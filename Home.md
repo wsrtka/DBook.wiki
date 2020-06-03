@@ -39,43 +39,31 @@ Book:
 
 Węzeł zawiera podstawowe informacje o książce.
 
-Atrybuty:
-- 
+Atrybuty
+- title // tytuł książki,
+- price // cena książki,
+- type // typ książki (podręcznik, zeszyt ćwiczeń, repetytorium, inne),
+- publisher // wydawca książki,
+- semester // semestr na jakim książka jest używana,
+- author // autor książki,
+- isbn // numer isbn książki,
+- state // stan książki (dostępna, zarezerwowana, zakupiona)
 
 Offer:
+Węzeł zawiera podstawowe informacje o ofercie sprzedaży.
 
-Węzeł zawiera podstawowe informacje o książce.
-
-Atrybuty:
+Atrybuty
 - 
 
 Invoice:
 
-Węzeł zawiera podstawowe informacje o książce.
-
-Atrybuty:
-- 
-
 User:
-
-Węzeł zawiera podstawowe informacje o książce.
-
-Atrybuty:
-- 
 
 Employee:
 
-Węzeł zawiera podstawowe informacje o książce.
-
-Atrybuty:
-- 
 
 Client:
 
-Węzeł zawiera podstawowe informacje o książce.
-
-Atrybuty:
-- 
 
 ## Technikalia
 
