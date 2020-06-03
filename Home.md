@@ -88,15 +88,104 @@ Poniższe węzły pełnią funkcje pomocnicze w samym systemie:
 
 ### Klasa Book
 
+- claimBook // funkcja pozwala oznaczyć książkę jako sprzedaną,
+
+- reserveBook // funkcja pozwala oznaczyć książkę jako zarezerwowaną,
+
+- disclaimBook // funkcja pozwala oznaczyć książkę jako możliwa do sprzedaży (jeżeli osoba, która ją zarezerwowała, zdecydowała się jej nie kupować),
+
+Enum BookState:
+
+(określa stan książki: Dostępna, Zarezerwowana, Sprzedana)
+
+Enum BookType:
+
+(określa typ książki: Podręcznik, Zeszyt ćwiczeń, Repetytorium, Inny)
+
 ### Klasa Invoice
+
+- calculateInvoice // funkcja liczy cenę zamówienia,
+
+- addBook // funkcja dodaje książkę do zamówienia,
+
+- acceptInvoice // funkcja umożliwia potwierdzenie płatności zamówienia,
+
+### Klasa Money
+
+(klasa umożliwia wygodne liczenie pieniędzy)
+
+- add // funkcja umożliwia dodanie kolejnej wartości do całości,
 
 ### Klasa Offer
 
+- addBook // funkcja umożliwia dodanie książki do oferty,
+
+- getUnsoldBooks // funkcja zwraca listę niesprzedanych książek,
+
+- calculateOfferRevenue // funkcja zwraca kwotę jaką trzeba zwrócić klientowi (liczone są tylko sprzedane książki),
+
+- acceptOffer // funkcja pozwala oznaczyć ofertę jako zaakceptowaną (zostały przyniesione książki),
+
 ### Klasa User
+
+- addOffer // funkcja umożliwia dodanie oferty sprzedaży,
+
+- addInvoice // funkcja umożliwia złożenie zamówienia,
+
+- listMyInvoices // funkcja umożliwia wypisanie własnych zamówień,
+
+- listMyOffers // funkcja umożliwia wypisanie własne oferty sprzedaży,
+
+- calculateInvoice // funkcja umożliwia obliczenie ceny swojego zamówienia,
 
 ### Klasa Employee
 
+- listSomeoneInvoices // funkcja pozwala wypisać zamówienia klienta,
+
+- listSomeoneOffers // funkcja pozwala wypisać oferty sprzedaży klienta,
+
+- listAllUsers // funkcja pozwala wypisać wszystkich klientów,
+
+- calculateInvoice // funkcja pozwala obliczyć cenę dowolnego zamówienia,
+
+- calculateOffer // funkcja pozwala obliczyć ilość pieniędzy jaką należy zwrócić klientowi,
+
+- listBookToReturn // funkcja pozwala wypisać listę książek z oferty, które się nie sprzedały (są do zwrotu),
+
+- listInvoicesBook // funkcja pozwala wypisać listę książek, które należy przynieść do klienta (bo je zamówił),
+
+- listOfferBooks // funkcja pozwala wypisać listę książek, które klient powinien przynieść,
+
+- acceptInvoice // funkcja pozwala zaakceptować zamówienie (zostało opłacone), ponadto książki na które klient się nie zdecydował są usuwane z zamówienia i są z powrotem dostępne w sprzedaży,
+
+- acceptOffer // funkcja pozwala zaakceptować ofertę (przyniesione zostały książki), ponadto książki które nie zostały przyniesione usuwane są z systemu,
+
+- deleteUnacceptedOffers // funkcja pozwala usunąć niezaakceptowane oferty sprzedaży,
+
+- deleteUnacceptedInvoices // funkcja pozwala usunąć niezaakceptowane zamówienia,
+
+
 ### Klasa Client
+
+(klasa nie posiada odrębnych funkcjonalności, ale zdecydowaliśmy się ja zachować, np. potencjalnie klient mógłby wystawiać opinie)
+
+### Klasa IdGenerator
+
+(celem klasy jest generowanie niepowtarzalnego ID dla każdego obiektu w bazie)
+
+- getNextID // funkcja zwraca następny wolny numer ID,
+
+### Interfejs Transactionable
+
+(klasy wykorzystują te funkcje w celu operacji na bazie danych)
+
+- addToBD // funkcja umożliwia dodanie obiektu do bazy,
+
+- removeFromDB // funkcja umożliwia usuwanie obiektu z bazy,
+
+- getFromDB // funkcja umożliwia zdobywanie obiektów z bazy danych,
+
+- update // funkcja umożliwia aktualizacje węzłów,
 
 ## Testy
 
