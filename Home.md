@@ -98,6 +98,8 @@ Poniższe węzły pełnią funkcje pomocnicze w samym systemie:
 
 ### Klasa Client
 
+## Testy
+
 ## Technikalia
 
 Zdecydowaliśmy się postawić bazę danych w chmurze korzystając z usługi [Neo4j Sandbox](https://neo4j.com/sandbox/). Niestety usługa umożliwia utrzymanie bazy na okres maksymalnie 10 dni, co spowodowało, że musieliśmy co 10 dni stawiać nowe bazy. Przy tworzeniu aplikacji javowej skorzystaliśmy z aplikacji Intellij. W samej aplikacji łączymy się z bazą za pomocą drivera Neo4j stworzonego dla Javy.
