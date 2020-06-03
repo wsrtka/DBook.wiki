@@ -9,7 +9,7 @@ Giełda ma działać w sposób "turowy". Najpierw odbywa się rejestracja użytk
 
 ## Model graficzny giełdy
 
-![](https://user-images.githubusercontent.com/58508596/83630692-87cc0f00-a59c-11ea-8004-b6cbdfff96e9.png")
+![Beztytulu](https://user-images.githubusercontent.com/58508596/83630692-87cc0f00-a59c-11ea-8004-b6cbdfff96e9.png")
 
 ## Technikalia
 
