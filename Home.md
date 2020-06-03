@@ -36,17 +36,46 @@ Klient:
 ### Opis węzłów
 
 Book:
-Węzeł zawiera podstawowe informacje o książce. 
+
+Węzeł zawiera podstawowe informacje o książce.
+
+Atrybuty:
+- 
 
 Offer:
 
+Węzeł zawiera podstawowe informacje o książce.
+
+Atrybuty:
+- 
+
 Invoice:
+
+Węzeł zawiera podstawowe informacje o książce.
+
+Atrybuty:
+- 
 
 User:
 
+Węzeł zawiera podstawowe informacje o książce.
+
+Atrybuty:
+- 
+
 Employee:
 
+Węzeł zawiera podstawowe informacje o książce.
+
+Atrybuty:
+- 
+
 Client:
+
+Węzeł zawiera podstawowe informacje o książce.
+
+Atrybuty:
+- 
 
 ## Technikalia
 
