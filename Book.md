@@ -1,4 +1,5 @@
 Klasa Book posiada następujące atrybuty:
+
 private static final IdGenerator idGen = new IdGenerator();
 
     private Integer bookID;
