@@ -50,12 +50,18 @@ Atrybuty
 - state // stan książki (dostępna, zarezerwowana, zakupiona)
 
 Offer:
+
 Węzeł zawiera podstawowe informacje o ofercie sprzedaży.
 
 Atrybuty
-- 
+- accepted // informacja o tym, czy oferta została zaakceptowana (czy zostały przyniesione jakiekolwiek książki wcześniej zadeklarowane przez użytkownika)
 
 Invoice:
+
+Węzeł zawiera podstawowe informacje o zakupie.
+
+Atrybuty
+- accepted // informacja o tym, czy zakup został zaakceptowany (czy zostały zakupione jakiekolwiek książki wcześniej zarezerwowane przez użytkownika)
 
 User:
 
