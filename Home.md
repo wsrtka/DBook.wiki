@@ -11,6 +11,8 @@ Giełda ma działać w sposób "turowy". Najpierw odbywa się rejestracja użytk
 
 // tu wstawić model graficzny
 
+## Technikalia
+
 ## Aktorzy i ich role 
 
 ### Aktorzy:
