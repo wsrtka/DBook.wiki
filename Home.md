@@ -33,13 +33,12 @@ Klient:
 ### Graf przedstawiający bazę danych
 ![Beztytulu](https://user-images.githubusercontent.com/58508596/83630692-87cc0f00-a59c-11ea-8004-b6cbdfff96e9.png)
 
-### Opis węzłów
-
-Book:
+###Book:
 
 Węzeł zawiera podstawowe informacje o książce.
 
 Atrybuty
+- id // numer id książki,
 - title // tytuł książki,
 - price // cena książki,
 - type // typ książki (podręcznik, zeszyt ćwiczeń, repetytorium, inne),
@@ -49,26 +48,38 @@ Atrybuty
 - isbn // numer isbn książki,
 - state // stan książki (dostępna, zarezerwowana, zakupiona)
 
-Offer:
+###Offer:
 
 Węzeł zawiera podstawowe informacje o ofercie sprzedaży.
 
 Atrybuty
+
+- id // numer id oferty,
 - accepted // informacja o tym, czy oferta została zaakceptowana (czy zostały przyniesione jakiekolwiek książki wcześniej zadeklarowane przez użytkownika)
 
-Invoice:
+###Invoice:
 
 Węzeł zawiera podstawowe informacje o zakupie.
 
 Atrybuty
+
+- id // numer id zakupu,
 - accepted // informacja o tym, czy zakup został zaakceptowany (czy zostały zakupione jakiekolwiek książki wcześniej zarezerwowane przez użytkownika)
 
-User:
+###User:
 
-Employee:
+Węzeł zawiera podstawowe informacje o użytkowniku systemu (informacje wspólnie zarówno dla pracownika, jak i zwykłego klienta).
 
+Atrybuty:
 
-Client:
+- id // numer id użytkownika,
+- name // imię użytkownika,
+- surname // nazwisko użytkownika,
+- email // adres email użytkownika,
+
+Poniższe węzły pełnią funkcje pomocnicze w samym systemie:
+- Employee
+- Client:
 
 
 ## Technikalia
