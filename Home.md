@@ -13,6 +13,21 @@ Giełda ma działać w sposób "turowy". Najpierw odbywa się rejestracja użytk
 - Pracownik,
 - Klient (pracownik też może być klientem)
 
+### Funkcję użytkowników systemu:
+
+Pracownik:
+- wgląd w zamówienie/oferty wszystkich klientów,
+- akceptowanie ofert i zamówień (połączone z akceptacją książek // po przyniesieniu, dezakceptacją zarezerwowanych książek, ale ostatecznie nie kupionych),
+- wygenerowanie listy niesprzedanych książek każdego klienta oraz obliczenie należnych mu pieniędzy,
+- wygenerowanie kwoty, którą klient musi zapłacić za zamówienie książki,
+- posiadanie wszystkich funkcjonalności klienta,
+
+Klient:
+- możliwość składania zamówień i ofert,
+- wgląd w dostępne książki (jeszcze nie zamówione),
+- rejestracja w systemie
+- może odebrać za opłatą zamówione książki/pieniądze ze sprzedanych książek/niesprzedane książki
+
 ## Model graficzny giełdy
 
 ### Graf przedstawiający bazę danych
@@ -20,6 +35,18 @@ Giełda ma działać w sposób "turowy". Najpierw odbywa się rejestracja użytk
 
 ### Opis węzłów
 
+Book:
+Węzeł zawiera podstawowe informacje o książce. 
+
+Offer:
+
+Invoice:
+
+User:
+
+Employee:
+
+Client:
 
 ## Technikalia
 
