@@ -83,6 +83,20 @@ Poniższe węzły pełnią funkcje pomocnicze w samym systemie:
 
 ## Funkcje używane przez klasy
 
+(!!! Każdy z węzłów jest reprezentowany przez oddzielną klasę aplikacji napisanej w Javie. Dlatego każdy węzeł ma odpowiednie funkcje odpowiedzialne za zapis, odczyt, usunięcie i zaktualizowanie bazy. Te funkcje nie będą tu opisywane. !!!)
+
+
+### Klasa Book
+
+### Klasa Invoice
+
+### Klasa Offer
+
+### Klasa User
+
+### Klasa Employee
+
+### Klasa Client
 
 ## Technikalia
 
