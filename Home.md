@@ -162,7 +162,7 @@ Enum BookType:
 
 - deleteUnacceptedOffers // funkcja pozwala usunąć niezaakceptowane oferty sprzedaży,
 
-- deleteUnacceptedInvoices // funkcja pozwala usunąć niezaakceptowane zamówienia,
+- deleteUnacceptedInvoices // funkcja pozwala usunąć niezaakceptowane zamówienia, z uwagi na turowość giełdy książki nie są dodawane do obrotu z powrotem, po prostu status książki nie zmienia się na "Zakupiona", więc osoba składające ofertę ma za zadanie książkę odebrać, 
 
 
 ### Klasa Client
