@@ -79,8 +79,7 @@ Atrybuty:
 
 Poniższe węzły pełnią funkcje pomocnicze w samym systemie:
 - Employee
-- Client:
-
+- Client
 
 ## Technikalia
 
