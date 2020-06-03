@@ -83,5 +83,7 @@ Poniższe węzły pełnią funkcje pomocnicze w samym systemie:
 
 ## Technikalia
 
+Zdecydowaliśmy się postawić bazę danych w chmurze korzystając z usługi [Neo4j Sandbox](https://neo4j.com/sandbox/). Niestety usługa umożliwia utrzymanie bazy na okres maksymalnie 10 dni, co spowodowało, że musieliśmy co 10 dni stawiać nowe bazy. Przy tworzeniu aplikacji javowej skorzystaliśmy z aplikacji Intellij. 
+
 ## Funkcje używane przez klasy
 
