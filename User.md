@@ -6,10 +6,10 @@ Zawiera podstawowe informacje o użytkowniku systemu (informacje wspólnie zaró
 
 ### Atrybuty
 
-    **id**: numer id użytkownika,
-    **name**: imię użytkownika,
-    **surname**: nazwisko użytkownika,
-    **email**: adres email użytkownika,
+**id**: numer id użytkownika,
+**name**: imię użytkownika,
+**surname**: nazwisko użytkownika,
+**email**: adres email użytkownika,
 
 
 ***
