@@ -26,6 +26,8 @@ Węzeł zawiera podstawowe informacje o książce.
 
 ***
 
+### Metody
+
 **claimBook** 
 
 Funkcja pozwala oznaczyć książkę jako sprzedaną.
