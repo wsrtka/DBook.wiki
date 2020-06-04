@@ -1,5 +1,5 @@
 ### Klasa
-Implementuje dodatkowe funkcje dostępne tylko dla pracowników zaangażowanych w giełdę.
+Dziedziczy po klasie **User**. Implementuje dodatkowe funkcje dostępne tylko dla pracowników zaangażowanych w giełdę.
 
 ***
 
