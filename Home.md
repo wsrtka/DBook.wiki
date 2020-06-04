@@ -95,19 +95,19 @@ Sprawdzamy, czy aplikacja właściwie obliczyła należną kwotę.
 
 **Sytuacja:**
 
-
+Użytkownik, który wystawił ofertę sprzedaży w określonym czasie może pojawić się po odbiór pieniędzy i niesprzedanych książek. Test ten sprawdza, czy właściwie wyliczana jest kwota do zwrotu, jak i lista książek do oddania.
 
 **Sekcja given:**
 
-
+Dane testowe: Trzy książki, jedna oferta, dwóch użytkowników.
 
 **Sekcja when:**
 
-
+Pierwszy użytkownik tworzy ofertę z trzema książkami. Drugi zamawia dwie z nich. Ponadto sprawdzamy, czy aplikacja właściwie oblicza wartość zamówienia. Akceptujemy zamówienie.
 
 **Sekcja then:**
 
-
+Sprawdzamy, czy kwota należna pierwszemu użytkownikowi jest właściwa oraz sprawdzamy, czy aplikacja poprawnie generuje listę książek do zwrotu (w tym przypadku jedna książka - book3).
 
 ### EmployeeTest.listInvoiceBookTest
 
