@@ -45,7 +45,7 @@ Funkcja pozwala zaakceptować ofertę (przyniesione zostały książki), ponadto
 
 **deleteUnacceptedOffers** 
 
-Funkcja pozwala usunąć niezaakceptowane oferty sprzedaży.
+Funkcja pozwala usunąć niezaakceptowane oferty sprzedaży. Dodane książki do niezaakceptowanej oferty są usuwane z systemu.
 
 **deleteUnacceptedInvoices** 
 
