@@ -59,37 +59,37 @@ Sprawdzamy, czy ilość ofert obydwóch użytkowników wynosi 0.
 
 Sytuacja:
 
-
+Celem tego testu jest sprawdzenie, czy aplikacja właściwie akceptuje zamówienie, tzn. czy książki po zapłaceniu mają stan "CLAIMED".
 
 Sekcja given:
 
-
+Deklarujemy testowe dane: dwóch użytkowników, jedna oferta sprzedaży z jedną książką.
 
 Sekcja when:
 
-
+Tworzymy ofertę sprzedaży. Tworzymy niezaakceptowane zamówienie.
 
 Sekcja then:
 
-
+Akceptujemy zamówienie. Sprawdzamy, czy stan książki jest "CLAIMED" oraz czy zamówienie zostało zaakceptowane.
 
 ### EmployeeTest.calculatingInvoiceTest
 
 Sytuacja:
 
-
+Aplikacja powinna właściwie liczyć kwotę jaką trzeba uiścić za zakup książek. Test ten sprawdza tą funkcjonalność. 
 
 Sekcja given:
 
-
+Dane testowe: Trzy książki, dwóch użytkowników, jedna oferta.
 
 Sekcja when:
 
-
+Jeden użytkownik tworzy ofertę sprzedaży z trzema książkami. Drugi użytkownik zamawia je wszystkie. Pracownik akceptuje jego zamówienie.
 
 Sekcja then:
 
-
+Sprawdzamy, czy aplikacja właściwie obliczyła należną kwotę.
 
 ### EmployeeTest.calculatingOfferAndListingBooksToReturnTest
 
