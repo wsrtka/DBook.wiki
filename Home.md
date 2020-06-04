@@ -37,6 +37,150 @@ Dokładny opis każdego z węzłów, które odwzorowywane są w postaci klas Jav
 
 ## Testy
 
+### EmployeeTest.deleteUnacceptedOfferTest
+
+Sytuacja:
+
+Użytkownicy robią oferty sprzedaży, ale nie przynoszą książek (oferty nie są akceptowane). Pracownik decyduje się usunąć niezaakceptowane oferty z bazy/aplikacji.
+
+Sekcja given:
+
+Deklarujemy testowe dane: trzy książki, dwóch użytkowników i dwa zamówienia (jedna dla pierwszego użytkownika z dwoma książkami, drugie dla drugiego użytkownika z jedną książką).
+
+Sekcja when:
+
+Tworzymy dwie oferty w systemie (ale ich nie akceptujemy, wywołujemy funkcję użytkownika addOffer). Następnie pracownik wywołuje funkcje deleteUnacceptedOffers.
+
+Sekcja then:
+
+Sprawdzamy, czy ilość ofert obydwóch użytkowników wynosi 0.
+
+### EmployeeTest.acceptInvoiceTest
+
+Sytuacja:
+
+
+
+Sekcja given:
+
+
+
+Sekcja when:
+
+
+
+Sekcja then:
+
+
+
+### EmployeeTest.calculatingInvoiceTest
+
+Sytuacja:
+
+
+
+Sekcja given:
+
+
+
+Sekcja when:
+
+
+
+Sekcja then:
+
+
+
+### EmployeeTest.calculatingOfferAndListingBooksToReturnTest
+
+Sytuacja:
+
+
+
+Sekcja given:
+
+
+
+Sekcja when:
+
+
+
+Sekcja then:
+
+
+
+### EmployeeTest.listInvoiceBookTest
+
+Sytuacja:
+
+
+
+Sekcja given:
+
+
+
+Sekcja when:
+
+
+
+Sekcja then:
+
+
+
+### EmployeeTest.listOfferBookTest
+
+Sytuacja:
+
+
+
+Sekcja given:
+
+
+
+Sekcja when:
+
+
+
+Sekcja then:
+
+
+
+### EmployeeTest.listSomeoneInvoicesTest
+
+Sytuacja:
+
+
+
+Sekcja given:
+
+
+
+Sekcja when:
+
+
+
+Sekcja then:
+
+
+
+### EmployeeTest.deleteUnacceptedBooksTest
+
+Sytuacja:
+
+
+
+Sekcja given:
+
+
+
+Sekcja when:
+
+
+
+Sekcja then:
+
+
+
 ## Technikalia
 
 Zdecydowaliśmy się postawić bazę danych w chmurze korzystając z usługi [Neo4j Sandbox](https://neo4j.com/sandbox/). Niestety usługa umożliwia utrzymanie bazy na okres maksymalnie 10 dni, co spowodowało, że musieliśmy co 10 dni stawiać nowe bazy. Przy tworzeniu aplikacji javowej skorzystaliśmy z aplikacji Intellij. W samej aplikacji łączymy się z bazą za pomocą drivera Neo4j stworzonego dla Javy.
