@@ -168,19 +168,19 @@ Sprawdzamy ilość zamówień drugiego użytkownika, jak i ich wspólną wartoś
 
 **Sytuacja:**
 
-
+W trakcie przyjmowania książek od pierwotnego właściciela może się okazać, że dana książka nie została przyniesiona, albo jest niezdatna do użycia. W tym celu mechanizm akceptacji oferty uzbrojony jest w mechanizm usuwania niezaakceptowanych książek.
 
 **Sekcja given:**
 
-
+Dane testowe: trzy książki, dwie oferty, dwóch użytkowników.
 
 **Sekcja when:**
 
-
+Tworzymy dwie oferty i je akceptujemy, jednak w drugiej ofercie (która pierwotnie składała się z dwóch książek) akceptujemy tylko jedną książkę.
 
 **Sekcja then:**
 
-
+Sprawdzamy, czy lista książek drugiej oferty ogranicza się tylko do jednej (nieusuniętej) książki.
 
 ## Technikalia
 
