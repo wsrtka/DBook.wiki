@@ -1,7 +1,18 @@
 ### Klasa
 Implementuje interfejs **Transactionable**.
+Węzeł zawiera podstawowe informacje o ofercie sprzedaży.
 
 ***
+
+### Atrybuty
+
+**id**: numer id oferty,
+
+**accepted**: informacja o tym, czy oferta została zaakceptowana (czy zostały przyniesione jakiekolwiek książki wcześniej zadeklarowane przez użytkownika)
+
+***
+
+### Metody
 
 **addBook** 
 
