@@ -5,7 +5,8 @@ W założeniu ma być systemem obsługi szkolnej giełdy podręczników zrealizo
 
 ## Funkcjonowanie giełdy
 
-Giełda ma działać w sposób "turowy". Najpierw odbywa się rejestracja użytkowników. Następnie użytkownicy będący zainteresowani sprzedażą książek mają za zadanie zadeklarować w systemie jakie książki zamierzają przynieść. Po przyniesieniu pracownik ma odsiać faktycznie przyniesione książki od zadeklarowanych. Kończy się czas, kiedy można przynieść książki. Ludzie zainteresowani kupnem książki mogą dodawać do swoich wirtualnych koszyków książki. Są one wtedy rezerwowane. Następnie klienci przychodzą po książki i za nie płacą. Możliwe jest nieodebranie danej książki. Po okresie wydawania książek pierwotni właściciele mogą przyjść w celu odebrania swoich pieniędzy, lub niesprzedanych książek.
+Giełda ma działać w sposób "turowy". Najpierw odbywa się rejestracja użytkowników. Następnie użytkownicy będący zainteresowani sprzedażą książek mają za zadanie zadeklarować w systemie jakie książki zamierzają przynieść. Po przyniesieniu pracownik ma odsiać faktycznie przyniesione książki od zadeklarowanych. Kończy się czas, kiedy można przynieść książki. Ludzie zainteresowani kupnem książki mogą dodawać do swoich wirtualnych koszyków książki. Są one wtedy rezerwowane. Następnie klienci przychodzą po książki i za nie płacą. Możliwe jest nieodebranie danej książki. Po okresie wydawania książek pierwotni właściciele mogą przyjść w celu odebrania swoich pieniędzy, lub niesprzedanych książek. Użytkownicy mogą wybierać książki z ogólnej puli dostępnych książek.
+
 ## Aktorzy i ich role 
 
 ### Aktorzy:
@@ -135,33 +136,33 @@ Użytkownik składający ofertę sprzedaży powinien zadeklarowane książki prz
 
 **Sekcja given:**
 
-
+Dane testowe: jeden użytkownik, jedna oferta, trzy książki.
 
 **Sekcja when:**
 
-
+Użytkownik tworzy ofertę z trzema książkami.
 
 **Sekcja then:**
 
-
+Sprawdzamy, czy wygenerowana przez aplikację lista książek, które klient powinien przynieść, zawiera wszystkie uprzednio zadeklarowane książki.
 
 ### EmployeeTest.listSomeoneInvoicesTest
 
 **Sytuacja:**
 
-
+Użytkownik może składać wiele zamówień. Jak przychodzi po odbiór, to system liczy dla niego całościową kwotę.
 
 **Sekcja given:**
 
-
+Dane testowe: trzy książki, dwóch użytkowników, jedno zamówienie.
 
 **Sekcja when:**
 
-
+Pierwszy użytkownik tworzy ofertę złożoną z trzech książek. Drugi użytkownik tworzy dwa zamówienia (jedno na dwie książki, drugie na jedną).
 
 **Sekcja then:**
 
-
+Sprawdzamy ilość zamówień drugiego użytkownika, jak i ich wspólną wartość.
 
 ### EmployeeTest.deleteUnacceptedBooksTest
 
