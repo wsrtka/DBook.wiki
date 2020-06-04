@@ -1,5 +1,5 @@
 ### Klasa
-Odwzoruje użytkownika (aktora) systemu. Dziedziczą po niej klasy **Employee** oraz **Customer**.
+Implementuje interfejs **Transactionable**. Odwzoruje użytkownika (aktora) systemu. Dziedziczą po niej klasy **Employee** oraz **Customer**.
 
 ***
 
