@@ -39,145 +39,145 @@ Dokładny opis każdego z węzłów, które odwzorowywane są w postaci klas Jav
 
 ### EmployeeTest.deleteUnacceptedOfferTest
 
-Sytuacja:
+**Sytuacja:**
 
 Użytkownicy robią oferty sprzedaży, ale nie przynoszą książek (oferty nie są akceptowane). Pracownik decyduje się usunąć niezaakceptowane oferty z bazy/aplikacji.
 
-Sekcja given:
+**Sekcja given:**
 
 Deklarujemy testowe dane: trzy książki, dwóch użytkowników i dwa zamówienia (jedna dla pierwszego użytkownika z dwoma książkami, drugie dla drugiego użytkownika z jedną książką).
 
-Sekcja when:
+**Sekcja when:**
 
 Tworzymy dwie oferty w systemie (ale ich nie akceptujemy, wywołujemy funkcję użytkownika addOffer). Następnie pracownik wywołuje funkcje deleteUnacceptedOffers.
 
-Sekcja then:
+**Sekcja then**
 
 Sprawdzamy, czy ilość ofert obydwóch użytkowników wynosi 0.
 
 ### EmployeeTest.acceptInvoiceTest
 
-Sytuacja:
+**Sytuacja:**
 
 Celem tego testu jest sprawdzenie, czy aplikacja właściwie akceptuje zamówienie, tzn. czy książki po zapłaceniu mają stan "CLAIMED".
 
-Sekcja given:
+**Sekcja given:**
 
 Deklarujemy testowe dane: dwóch użytkowników, jedna oferta sprzedaży z jedną książką.
 
-Sekcja when:
+**Sekcja when:**
 
 Tworzymy ofertę sprzedaży. Tworzymy niezaakceptowane zamówienie.
 
-Sekcja then:
+**Sekcja then:**
 
 Akceptujemy zamówienie. Sprawdzamy, czy stan książki jest "CLAIMED" oraz czy zamówienie zostało zaakceptowane.
 
 ### EmployeeTest.calculatingInvoiceTest
 
-Sytuacja:
+**Sytuacja:**
 
 Aplikacja powinna właściwie liczyć kwotę jaką trzeba uiścić za zakup książek. Test ten sprawdza tą funkcjonalność. 
 
-Sekcja given:
+**Sekcja given:**
 
 Dane testowe: Trzy książki, dwóch użytkowników, jedna oferta.
 
-Sekcja when:
+**Sekcja when:**
 
 Jeden użytkownik tworzy ofertę sprzedaży z trzema książkami. Drugi użytkownik zamawia je wszystkie. Pracownik akceptuje jego zamówienie.
 
-Sekcja then:
+**Sekcja then:**
 
 Sprawdzamy, czy aplikacja właściwie obliczyła należną kwotę.
 
 ### EmployeeTest.calculatingOfferAndListingBooksToReturnTest
 
-Sytuacja:
+**Sytuacja:**
 
 
 
-Sekcja given:
+**Sekcja given:**
 
 
 
-Sekcja when:
+**Sekcja when:**
 
 
 
-Sekcja then:
+**Sekcja then:**
 
 
 
 ### EmployeeTest.listInvoiceBookTest
 
-Sytuacja:
+**Sytuacja:**
 
 
 
-Sekcja given:
+**Sekcja given:**
 
 
 
-Sekcja when:
+**Sekcja when:**
 
 
 
-Sekcja then:
+**Sekcja then:**
 
 
 
 ### EmployeeTest.listOfferBookTest
 
-Sytuacja:
+**Sytuacja:**
 
 
 
-Sekcja given:
+**Sekcja given:**
 
 
 
-Sekcja when:
+**Sekcja when:**
 
 
 
-Sekcja then:
+**Sekcja then:**
 
 
 
 ### EmployeeTest.listSomeoneInvoicesTest
 
-Sytuacja:
+**Sytuacja:**
 
 
 
-Sekcja given:
+**Sekcja given:**
 
 
 
-Sekcja when:
+**Sekcja when:**
 
 
 
-Sekcja then:
+**Sekcja then:**
 
 
 
 ### EmployeeTest.deleteUnacceptedBooksTest
 
-Sytuacja:
+**Sytuacja:**
 
 
 
-Sekcja given:
+**Sekcja given:**
 
 
 
-Sekcja when:
+**Sekcja when:**
 
 
 
-Sekcja then:
+**Sekcja then:**
 
 
 
