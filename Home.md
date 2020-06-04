@@ -131,7 +131,7 @@ Sprawdzamy, czy zarówno jedna, jak i druga książka znajduje się w liście ks
 
 **Sytuacja:**
 
-
+Użytkownik składający ofertę sprzedaży powinien zadeklarowane książki przynieść. 
 
 **Sekcja given:**
 
