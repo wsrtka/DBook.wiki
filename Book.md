@@ -1,16 +1,16 @@
-Klasa Book posiada następujące atrybuty:
+### Klasa
+Implementuje interfejs **Transactionable**.
 
-private static final IdGenerator idGen = new IdGenerator();
+***
 
-    private Integer bookID;
+**claimBook** 
 
-    private String title;
-    private Float price;
-    private BookType type;
-    private String publisher;
-    private Integer semester;
-    private String author;
-    private String isbn;
-    private BookState state;
+Funkcja pozwala oznaczyć książkę jako sprzedaną.
 
-    private Map<String, Object> params;
+**reserveBook** 
+
+Funkcja pozwala oznaczyć książkę jako zarezerwowaną.
+
+**disclaimBook** 
+
+Funkcja pozwala oznaczyć książkę jako możliwa do sprzedaży (jeżeli osoba, która ją zarezerwowała, zdecydowała się jej nie kupować).
