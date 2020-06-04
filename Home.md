@@ -113,19 +113,19 @@ Sprawdzamy, czy kwota należna pierwszemu użytkownikowi jest właściwa oraz sp
 
 **Sytuacja:**
 
-
+Gdy użytkownik składa zamówienie, to aplikacja powinna poprawnie wypisać książki, które należy mu dać (jak przyjdzie po odbiór).
 
 **Sekcja given:**
 
-
+Dane testowe: Dwie książki, dwóch użytkowników, jedna oferta.
 
 **Sekcja when:**
 
-
+Pierwszy użytkownik składa ofertę sprzedaży z dwoma książkami. Drugi je zamawia.
 
 **Sekcja then:**
 
-
+Sprawdzamy, czy zarówno jedna, jak i druga książka znajduje się w liście książek do wydania dla drugiego użytkownika.
 
 ### EmployeeTest.listOfferBookTest
 
